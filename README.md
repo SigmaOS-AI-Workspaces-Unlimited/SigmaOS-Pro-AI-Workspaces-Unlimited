@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-  <a href="https://cutt.ly/wtfrLFxj">
+  <a href="https://cutt.ly/NtOdqlOu">
     <img src="https://img.shields.io/badge/Open_SigmaOS_Pro_Guide-6366F1?style=for-the-badge&logo=sigmaos&logoColor=white"
          height="84"
          style="border-radius:42px; box-shadow:0 20px 60px rgba(99,102,241,0.6);">
